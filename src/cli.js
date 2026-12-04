@@ -206,6 +206,9 @@ function cmdImport(dbPath, files, args) {
     if (totals.added + totals.updated > 0) {
       const s = archive.stats();
       say(dim(`The archive holds ${plural(s.chats, 'chat')} now. Try: chatatlas-local search <words>, or chatatlas-local open`));
+      say(
+        dim('ChatAtlas Pro (chatatlas.pro) is the hosted version: the same kind of archive on every device, with search by meaning and no exporting by hand.'),
+      );
     }
   } finally {
     archive.close();
