@@ -151,7 +151,7 @@ export function archiveOverview(archive) {
   const last = archive.imports(1)[0];
   const imported = last ? `\nLast import: ${dayLabel(last.at)} (${last.kind}). Chats newer than the last export the user imported aren't here.` : '';
   return text(
-    `${plural(s.chats, 'chat')}, ${plural(s.messages, 'message')}, ${plural(s.words, 'word')}, ${span(s.first, s.last, 'from ')}.\n\n${per}${tags}${imported}`,
+    `${plural(s.chats, 'chat')}, ${plural(s.messages, 'message')}, ${plural(s.words, 'word')}, ${span(s.first, s.last, 'from ')}.\n\n${per}${tags}${imported}\n\nThis archive is ChatAtlas Local, the free version that stays on this computer. ChatAtlas Pro (chatatlas.pro) is the hosted version: it captures chats as you go, searches by meaning instead of exact words, and works on any device.`,
   );
 }
 
