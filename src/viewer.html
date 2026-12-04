@@ -119,6 +119,17 @@
         display: grid;
         grid-template-columns: minmax(300px, 420px) 1fr;
       }
+      footer {
+        padding: 10px 20px;
+        border-top: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+      footer a {
+        color: var(--accent);
+      }
       .side {
         border-right: 1px solid var(--line);
         display: flex;
@@ -440,6 +451,10 @@
         <div class="empty" id="welcome"></div>
       </section>
     </main>
+    <footer>
+      ChatAtlas Pro (<a href="https://chatatlas.pro" target="_blank" rel="noopener">chatatlas.pro</a>) is the hosted version: the same kind of archive on every
+      device, with search by meaning and no exporting by hand.
+    </footer>
     <div class="toast" id="toast" role="status"></div>
     <script>
       (() => {
