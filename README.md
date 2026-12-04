@@ -30,6 +30,11 @@ file on your computer. Then you can:
 
 No account, no server, no telemetry. It never connects to the internet.
 
+This is the free version, and it stays free. If you would rather have this kind of archive
+online, on every device, searchable by meaning instead of exact words, that is
+[ChatAtlas Pro](https://chatatlas.pro), the hosted version. The
+[comparison](#chatatlas-local-and-chatatlas-pro) is further down.
+
 ## Get started
 
 You need [Node.js](https://nodejs.org) 22.16 or newer (or 24). Then:
