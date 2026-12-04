@@ -1,5 +1,13 @@
 # Changes
 
+## 0.1.5
+
+- ChatAtlas Pro (chatatlas.pro), the hosted version, is easier to find from here. The README
+  says near the top which version this is and links the comparison, a successful `import`
+  mentions Pro once the archive grows, `archive_overview` names it at the end of its report,
+  and the browser view links it in a footer. ChatAtlas Local itself is unchanged: free, on
+  your computer only, and it still never connects to the internet.
+
 ## 0.1.4
 
 - `mcp --http`: the same MCP server at `http://127.0.0.1:8770/mcp`, for assistants that live in a
