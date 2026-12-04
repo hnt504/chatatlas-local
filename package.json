@@ -1,8 +1,8 @@
 {
   "name": "chatatlas-local",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "mcpName": "io.github.hnt504/chatatlas-local",
-  "description": "Your ChatGPT and Claude chats, searchable on your own computer, and readable by Claude through MCP. Nothing leaves your machine.",
+  "description": "Your ChatGPT and Claude chats, searchable on your own computer, and readable by Claude through MCP. Nothing leaves your machine. The free, local version of ChatAtlas (chatatlas.pro).",
   "type": "module",
   "bin": {
     "chatatlas-local": "bin/chatatlas-local.js"
