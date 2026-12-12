@@ -1,42 +1,40 @@
-# ChatAtlas Local
+# ChatAtlas
 
-Your ChatGPT and Claude chats, searchable on your own computer. Ask Claude "what did ChatGPT tell me
-about my sourdough starter?" or "find the chat where I planned the garden beds", and it searches
-and reads your saved conversations to answer.
+Your ChatGPT, Claude, Gemini and other AI chats, searchable from Claude. Ask "what did ChatGPT tell
+me about my sourdough starter?" or "find the chat where I planned the garden beds", and Claude
+searches and reads the conversations saved in your [ChatAtlas](https://chatatlas.pro) account to
+answer.
 
 ## What's in this plugin
 
-- **An MCP server** (`chatatlas-local`, started with `npx chatatlas-local@<version> mcp`) with five
-  read-only tools: `search_chats`, `list_chats`, `read_chat`, `recent_topics` and
-  `archive_overview`. They can't change, tag or delete anything.
-- **A skill** that tells Claude when to look in your saved chats, how to search and read them, and
-  how to bring in a new export when you ask.
+- **A connection to ChatAtlas** at `https://chatatlas.pro/mcp`, with four read-only tools:
+  `search_chats`, `list_chats`, `read_chat` and `recent_topics`. They can't change, move, share or
+  delete anything.
+- **A skill** that tells Claude when to look in your saved chats and how to search and read them.
 
-It runs in Claude Code and in Cowork sessions on your computer, and needs
-[Node.js](https://nodejs.org) 22.16 or newer (or 24). In Claude Code:
+Nothing is installed or run on your computer. The plugin holds no programs, only the address above
+and the skill.
 
-```
-/plugin install chatatlas-local --marketplace hnt504/chatatlas-local
-```
+## What you need
 
-## Bring your chats in
+A ChatAtlas account with chats saved in it. Connecting an assistant is part of ChatAtlas Pro, and
+new accounts start with a 14-day Pro trial. On the free plan the tools answer with a note about
+upgrading and nothing else. Plans and prices: https://chatatlas.pro/pricing
 
-Ask ChatGPT (Settings → Data controls → Export data) and Claude (Settings → Privacy → Export data)
-for your data exports. Each arrives by email as a .zip. Then ask Claude to import it, or run:
-
-```sh
-npx -y chatatlas-local@0.1.5 import ~/Downloads/<your export>.zip
-```
+The first time Claude uses the plugin, a browser page opens where you sign in to ChatAtlas and
+choose Allow. You can disconnect at any time in ChatAtlas under Settings, Connected apps.
 
 ## Data and privacy
 
-Everything stays on your computer. Your chats are kept in one file, `~/.chatatlas-local/chatatlas.db`.
-ChatAtlas Local makes no network connections, collects nothing and sends nothing anywhere. The
-only download is the package itself, from npm, when the plugin first starts the server. What Claude
-reads from your archive to answer you is part of your conversation with Claude, like anything else
-you tell it. The full privacy policy:
-https://github.com/hnt504/chatatlas-local#privacy-policy
+Your chats stay in your ChatAtlas account. Claude reads only what it needs to answer you, as you,
+so it can never see another person's chats, your password, your billing or your API keys. What
+Claude reads from your archive becomes part of your conversation with Claude, like anything else you
+tell it. The privacy policy: https://chatatlas.pro/privacy
 
-Source, issues and the full command line: https://github.com/hnt504/chatatlas-local
+## Would you rather keep everything on your own computer?
+
+ChatAtlas Local is the free, open-source version: your chats in one file on your computer, no
+account and no network connections. It is a separate plugin, installed from its own repository:
+https://github.com/hnt504/chatatlas-local
 
 MIT license.
