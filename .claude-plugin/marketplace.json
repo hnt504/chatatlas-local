@@ -1,6 +1,6 @@
 {
   "name": "chatatlas-local",
-  "description": "ChatAtlas Local: your ChatGPT and Claude chats, searchable on your own computer.",
+  "description": "ChatAtlas: your ChatGPT, Claude and other AI chats, searchable from Claude. ChatAtlas Local keeps them on your own computer; ChatAtlas reads your chatatlas.pro account.",
   "owner": {
     "name": "Heather Turner",
     "url": "https://github.com/hnt504"
@@ -8,8 +8,13 @@
   "plugins": [
     {
       "name": "chatatlas-local",
-      "source": "./plugin",
+      "source": "./plugin-local",
       "description": "Search and read your saved ChatGPT and Claude chats, kept in one file on your own computer."
+    },
+    {
+      "name": "chatatlas",
+      "source": "./plugin",
+      "description": "Search and read the AI chats saved in your ChatAtlas account (chatatlas.pro). Nothing runs on your computer."
     }
   ]
 }
