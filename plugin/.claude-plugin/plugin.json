@@ -1,10 +1,11 @@
 {
   "name": "chatatlas",
   "displayName": "ChatAtlas",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Search and read your saved ChatGPT, Claude, Gemini and other AI chats from your ChatAtlas account. Read-only tools, and you sign in to allow it.",
   "author": { "name": "Heather Turner", "url": "https://github.com/hnt504" },
   "homepage": "https://chatatlas.pro",
+  "privacyPolicyUrl": "https://chatatlas.pro/privacy",
   "repository": "https://github.com/hnt504/chatatlas-local",
   "license": "MIT",
   "keywords": ["chatgpt", "claude", "gemini", "chat history", "search", "archive", "memory"]

@@ -94,6 +94,12 @@ test("the directory plugin runs nothing on the user's computer", () => {
       assert.ok(!word.test(body), `${file} has ${word}: the directory refuses plugins that run or install a package`);
     }
   }
+  // The directory's policy check also refuses web addresses, bare domains and words about
+  // installing or running commands in a skill's text. They may stay in the README and in link fields.
+  const skill = read('plugin/skills/chatatlas/SKILL.md');
+  for (const word of [/https?:/, /\bwww\./, /\.(pro|com|io|org|net)\b/, /@/, /\binstall/i, /\bcommands?\b/i, /\bdownload/i]) {
+    assert.ok(!word.test(skill), `the directory skill has ${word}: the directory refuses it`);
+  }
   const manifest = JSON.parse(read('plugin/.claude-plugin/plugin.json'));
   assert.equal(manifest.name, 'chatatlas');
   for (const key of ['hooks', 'commands', 'agents', 'mcpServers', 'lspServers']) {

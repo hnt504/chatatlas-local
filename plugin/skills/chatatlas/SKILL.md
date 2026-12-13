@@ -5,9 +5,9 @@ description: Search and read the user's saved ChatGPT, Claude, Gemini and other 
 
 # Your saved chats (ChatAtlas)
 
-The user keeps their AI conversations in ChatAtlas (chatatlas.pro), saved from ChatGPT, Claude,
-Gemini, Grok, Perplexity and DeepSeek. This plugin's `chatatlas` connection reads that account. The
-tools only read: nothing can be changed, moved, shared or deleted.
+The user keeps their AI conversations in ChatAtlas, saved from ChatGPT, Claude, Gemini, Grok,
+Perplexity and DeepSeek. This plugin's `chatatlas` connection reads that account. The tools only
+read: nothing can be changed, moved, shared or deleted.
 
 ## Find, then read
 
@@ -34,4 +34,4 @@ they talked about lately).
 - **The chat isn't there:** ChatAtlas only has what the user saved. Their browser extension saves
   chats as they go, and the website can bring in ChatGPT and Claude data exports.
 
-Never run commands or install anything on the user's computer for this plugin. It needs none.
+Everything here works through the connection. Nothing needs to be set up on the user's computer.
