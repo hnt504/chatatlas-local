@@ -28,6 +28,13 @@ for your data exports. Each arrives by email as a .zip. Then ask Claude to impor
 npx -y chatatlas-local@0.1.5 import ~/Downloads/<your export>.zip
 ```
 
+## Looking for ChatAtlas Pro?
+
+Want your chats saved by themselves from ChatGPT, Claude, Gemini and other assistants, and
+searchable by meaning on any device? That is ChatAtlas Pro, the hosted version, at
+https://chatatlas.pro. ChatAtlas Local is a separate, free program. It never connects to Pro, or
+to anything else.
+
 ## Data and privacy
 
 Everything stays on your computer. Your chats are kept in one file, `~/.chatatlas-local/chatatlas.db`.

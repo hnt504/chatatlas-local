@@ -30,10 +30,10 @@ file on your computer. Then you can:
 
 No account, no server, no telemetry. It never connects to the internet.
 
-This is the free version, and it stays free. If you would rather have this kind of archive
-online, on every device, searchable by meaning instead of exact words, that is
-[ChatAtlas Pro](https://chatatlas.pro), the hosted version. The
-[comparison](#chatatlas-local-and-chatatlas-pro) is further down.
+This is the free version, and it stays free. Want new chats saved by themselves as you talk to
+ChatGPT, Claude, Gemini and others, and searchable by meaning on any device? That is
+[ChatAtlas Pro](https://chatatlas.pro), the hosted version. ChatAtlas Local never connects to it,
+or to anything else. The [comparison](#chatatlas-local-and-chatatlas-pro) is further down.
 
 ## Get started
 
@@ -241,7 +241,12 @@ ChatAtlas Local is a program that runs on your computer. It has no servers and n
 ## ChatAtlas Local and ChatAtlas Pro
 
 ChatAtlas Local is free and open source, and stays that way.
-[ChatAtlas Pro](https://chatatlas.pro) is the hosted version, for people who want more:
+[ChatAtlas Pro](https://chatatlas.pro) is the hosted version, for people who want more. It is a
+separate product with its own account, and it has a free plan to start with.
+
+The two never talk to each other. ChatAtlas Local has no sign-in, no sync and no link to Pro;
+it makes no network connection of any kind. If you want chats in both, you move them yourself
+with a backup file (see below).
 
 | | Local | Pro |
 | --- | --- | --- |
@@ -250,7 +255,9 @@ ChatAtlas Local is free and open source, and stays that way.
 | Claude Desktop, Claude Code, Cursor and more | ✓ | ✓ |
 | Your data stays on your computer | ✓ | Kept in your account |
 | Gemini, Grok, Perplexity, DeepSeek and more | Through a ChatAtlas backup | ✓ |
+| New chats saved by themselves (browser extension) | | ✓ |
 | Search by meaning | | ✓ |
+| Ask questions across your whole archive | | ✓ |
 | ChatGPT and claude.ai on the web | | ✓ |
 | Folders, projects, any device | | ✓ |
 
